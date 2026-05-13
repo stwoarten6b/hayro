@@ -6,6 +6,8 @@ Dextra is a production-oriented web application that combines conversational AI 
 
 ---
 
+<img width="1901" height="866" alt="image (3)" src="https://github.com/user-attachments/assets/f27cdd7c-6a32-489d-97f5-dd0377eba611" />
+
 ## Table of contents
 
 - [Overview](#overview)
